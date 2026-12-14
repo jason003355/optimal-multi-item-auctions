@@ -10,8 +10,8 @@ I extend Myerson's virtual value approach to multi-item auctions with independen
 
 In this setting, I address both questions posed by [Yao (2017)](https://doi.org/10.1145/3033274.3085120).
 
-1. **BIC versus DSIC.** For all $n,d \ge 2$, I prove that the maximum expected revenue under Bayesian incentive compatibility (BIC) strictly exceeds the supremum under dominant-strategy incentive compatibility (DSIC). Both benchmarks impose interim individual rationality.
-2. **Computing optimal BIC revenue.** I construct an optimal BIC auction and give a method for computing its expected revenue to any desired precision, with a provable error bound.
+1. **BIC versus DSIC.** Under interim individual rationality, the maximum expected revenue achievable with Bayesian incentive compatibility (BIC) strictly exceeds the supremum achievable with dominant-strategy incentive compatibility (DSIC) for all $n,d \ge 2$.
+2. **Computing optimal BIC revenue.** I give a method for computing optimal BIC revenue.
 
 Even under DSIC, the seller can earn strictly more than by selling the goods separately in second-price auctions with a reserve of $1/2$.
 
